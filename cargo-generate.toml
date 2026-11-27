@@ -1,9 +1,5 @@
 [template]
 exclude = [
-    "resources/WinNotify.sys",
-    "resources/geist.ttf",
-    "resources/icon.ico",
-    "resources/logo.png",
-    "resources/tahoma.ttf",
-    "src/app/config_system/codegen.rs",
+    "src/config_system/keys.rs",
+    "src/config_system/macros.rs",
 ]

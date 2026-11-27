@@ -18,7 +18,7 @@ use crate::player::AppData;
 const SCHEMA_TOML: &str = include_str!("../config_schema.toml");
 
 fn main() {
-    newbase::init::custom_builder(AppData::default(), "deadlock.exe", Some(1422450))
+    newbase::init::custom_builder(AppData::default(), "game.exe", None)
         .expect("Failed to initialize runtime")
         .with_logic(esp::system())
         .with_config_schema_str(SCHEMA_TOML, "config.toml")

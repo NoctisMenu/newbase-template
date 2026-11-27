@@ -88,8 +88,8 @@ fn build_skeleton_links(bone_map: &HashMap<String, usize>) -> [Vec<usize>; 5] {
 #[logic_system(name = "esp")]
 fn esp(
     app: &mut App<AppData>,
-    ui: &newoverlay::imgui::Ui,
-    draw_list: &newoverlay::imgui::DrawListMut,
+    ui: &composite::imgui::Ui,
+    draw_list: &composite::imgui::DrawListMut,
 ) {
     let offsets = resolved_offsets();
     let client_base = client_base();
